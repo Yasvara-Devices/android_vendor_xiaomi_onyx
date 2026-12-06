@@ -14643,6 +14643,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisplayconfig.qti",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -14671,6 +14672,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisplaydebug",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -15220,6 +15222,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdrmutils",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -15908,6 +15911,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libgpu_tonemapper",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -16364,6 +16368,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhistogram",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22496,6 +22501,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdMetaData",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -22715,6 +22721,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdutils",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -23477,6 +23484,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqservice",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -24296,6 +24304,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdmclient",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -24339,6 +24348,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdmcore",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -24383,6 +24393,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdmdal",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -24476,6 +24487,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdmutils",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -43886,6 +43898,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.display.composer-service",
     owner: "xiaomi",
+    installable: false,
     target: {
         android_arm64: {
             srcs: [
