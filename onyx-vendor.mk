@@ -2661,7 +2661,6 @@ PRODUCT_PACKAGES += \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdedrm \
     libsdm-brightnessaware-parser \
     libsdm-color \
     libsdm-colormgr-algo \
@@ -2669,7 +2668,7 @@ PRODUCT_PACKAGES += \
     libsdmclient \
     libsdmcore \
     libsdmdal \
-    libsdmextension \
+    libsdmextension_orig \
     libsdmutils \
     libsdsprpc \
     libseclog \

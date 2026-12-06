@@ -24149,6 +24149,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdedrm",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -24423,8 +24424,9 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdmextension",
+    name: "libsdmextension_orig",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
