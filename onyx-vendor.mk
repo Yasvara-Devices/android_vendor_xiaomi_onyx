@@ -3232,7 +3232,6 @@ PRODUCT_PACKAGES += \
     libwindns \
     libwvkeybox \
     libxmi_slow_motion_mein \
-    sensors.touch.detect \
     sensors.ultrasoundproximity \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
@@ -3460,7 +3459,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-service-qti \
     dvs-aidl-service \
     misensor_camera \
-    vendor.xiaomi.hw.touchfeature-service \
     toucheventcheck
 
 PRODUCT_PACKAGES += \
