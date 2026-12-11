@@ -19,7 +19,7 @@ $(call add-radio-file-sha1-checked,radio/featenabler.img,89bb85ec4316d8ae1ee5cc6
 $(call add-radio-file-sha1-checked,radio/hyp.img,ea1897aee607f5d003a8882af0a7cee034346487)
 $(call add-radio-file-sha1-checked,radio/idmanager.img,8a6a0273173da0e06c82186dc4c30b68452edb8a)
 $(call add-radio-file-sha1-checked,radio/imagefv.img,9ad639b23bddb45f68c3ae0107d2f4855e935215)
-$(call add-radio-file-sha1-checked,radio/keymaster.img,a82887fe522875c414ccdcce86be93d9bbbe16e6)
+$(call add-radio-file-sha1-checked,radio/keymaster.img,605c452ea6d4528b839fe489fe90ebb64cef8d04)
 $(call add-radio-file-sha1-checked,radio/modem.img,0a74b7f1bfe30c887294d0a26239d60892fd84c6)
 $(call add-radio-file-sha1-checked,radio/modemfirmware.img,7f81fb2789e0652f75e5e62c8b61aab58755e6d9)
 $(call add-radio-file-sha1-checked,radio/multiimgqti.img,2a5602cdc130e2659af90d9b656a106a45dd8dd4)
