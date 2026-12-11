@@ -1065,7 +1065,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/init.cirrus.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.cirrus.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/misensor_camera.rc:$(TARGET_COPY_OUT_ODM)/etc/init/misensor_camera.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/izat_device.conf:$(TARGET_COPY_OUT_ODM)/etc/izat_device.conf \
     vendor/xiaomi/onyx/proprietary/odm/etc/mdss_dsi_o10u_36_02_0b_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_o10u_36_02_0b_dsc_vid_mi.xml \
     vendor/xiaomi/onyx/proprietary/odm/etc/mdss_dsi_o10u_42_02_0a_dsc_vid_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_o10u_42_02_0a_dsc_vid_mi.xml \
@@ -2986,7 +2985,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.misys.common-V3-ndk \
     vendor.xiaomi.hardware.misys.core-V1-ndk \
     vendor.xiaomi.sensor.camera-V1-ndk \
-    vendor.xiaomi.sensor.citsensorservice-V1-ndk \
     vendor_lib_rfsa_adsp_activity_napp_header \
     vendor_lib_rfsa_adsp_activity_so \
     vendor_lib_rfsa_adsp_chre_qsh_shim_so \
@@ -3176,7 +3174,6 @@ PRODUCT_PACKAGES += \
     libawcal \
     libcamera_scene \
     libcameraheif \
-    libclient2slpi.notifier \
     libcolortempmode \
     libcrussp \
     libdisplaycount \
@@ -3362,7 +3359,6 @@ PRODUCT_PACKAGES += \
     misensor_camera.xml \
     vendor.qti.gnss-service.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
-    vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     SoterProvisioningTool \
     adpl \
     adsprpcd \
@@ -3465,7 +3461,6 @@ PRODUCT_PACKAGES += \
     dvs-aidl-service \
     misensor_camera \
     vendor.xiaomi.hw.touchfeature-service \
-    vendor.xiaomi.sensor.citsensorservice.aidl \
     toucheventcheck
 
 PRODUCT_PACKAGES += \
