@@ -2657,7 +2657,6 @@ PRODUCT_PACKAGES += \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmextension_orig \
     libsdsprpc \
     libseclog \
     libsensor_calibration \
