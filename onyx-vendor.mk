@@ -3232,7 +3232,6 @@ PRODUCT_PACKAGES += \
     libwindns \
     libwvkeybox \
     libxmi_slow_motion_mein \
-    sensors.ultrasoundproximity \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
     vendor.xiaomi.hardware.framemaster-V1-ndk \
