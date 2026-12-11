@@ -3191,7 +3191,6 @@ PRODUCT_PACKAGES += \
     libmiClstc \
     libmiSAT \
     libmiSATTranslate \
-    libmiSensorCtrl \
     libmiStereoCalibLib_qual \
     libmiXmlParser \
     libmiZA \
