@@ -43665,75 +43665,7 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "vendor.xiaomi.hardware.displayfeature_aidl-service",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.xiaomi.hardware.displayfeature_aidl-service",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libbase",
-                "libutils",
-                "libbinder",
-                "libhardware",
-                "libbinder_ndk",
-                "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
 
-cc_prebuilt_binary {
-    name: "hypsys_vendor",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hypsys_vendor",
-            ],
-            shared_libs: [
-                "vendor.xiaomi.hardware.blackbox-V1-ndk",
-                "libmisight",
-                "libcutils",
-                "libcrypto",
-                "libz",
-                "libbase",
-                "liblog",
-                "libutils",
-                "libbinder_ndk",
-                "libjsoncpp",
-                "vendor.xiaomi.hardware.misys.core-V1-ndk",
-                "vendor.xiaomi.hardware.misys.common-V3-ndk",
-                "xiaomi.system.hypsys.common-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
 
 cc_prebuilt_binary {
     name: "ims-dataservice-daemon",

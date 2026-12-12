@@ -3388,8 +3388,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    vendor.xiaomi.hardware.displayfeature_aidl-service \
-    hypsys_vendor \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
