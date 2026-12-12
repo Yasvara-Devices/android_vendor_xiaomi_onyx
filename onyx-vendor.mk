@@ -3357,7 +3357,6 @@ PRODUCT_PACKAGES += \
     SoterProvisioningTool \
     adpl \
     adsprpcd \
-    batterysecret \
     cdsprpcd \
     cnd \
     cnss-daemon \
@@ -3410,7 +3409,6 @@ PRODUCT_PACKAGES += \
     pm-proxy \
     pm-service \
     port-bridge \
-    power_off_alarm \
     ppd \
     qcc-vendor \
     qdcmss \
