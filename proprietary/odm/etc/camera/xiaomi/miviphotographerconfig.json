@@ -1,6 +1,6 @@
 {
     "QuickviewSupport": 1,
-    "MaxMFNRCount":[3,3],//MFNR并行任务
+    "MaxMFNRCount":[5,5],//MFNR并行任务
     "HighQualityQuickShotSupport":["0x343DFF7","0x343DFF7"],//[低端,高端]
     "QuickShotDelayTimeMask":"0x208022202222020",
     //上述mask含义详见：https://xiaomi.f.mioffice.cn/docx/doxk4Q8hPhEZxf39m0KwV1uiiDc
@@ -32,10 +32,10 @@
             //MIVIFull 0001 \MFNRFull 0010 \mihalmfnrfull 0100\quickshot 1000
             //原模式：hdr
             "PhtType":[1],
-            "SupportAnchorQuickview":false,
+            "SupportAnchorQuickview":true,
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[2,2],//后处理任务数
+                "MaxMIVICount":[4,4],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                     {
@@ -101,11 +101,11 @@
         {
             //原模式：hdrsr
             "PhtType":[5],
-            "SupportAnchorQuickview":false,
+            "SupportAnchorQuickview":true,
             "QuickShotConfig"://触发条件
             {
                 "ZoomRatio":[0.0,9.9],
-                "MaxMIVICount":[2,2],//后处理任务数
+                "MaxMIVICount":[4,4],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                    {
@@ -202,10 +202,10 @@
         {
             //原模式：bokeh hdr
             "PhtType":[12],
-            "SupportAnchorQuickview":false,
+            "SupportAnchorQuickview":true,
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[2,2],//后处理任务数
+                "MaxMIVICount":[4,4],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                     {
@@ -283,7 +283,7 @@
             "PhtType":[34],
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[2,2],//后处理任务数
+                "MaxMIVICount":[4,4],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                    {
@@ -316,7 +316,7 @@
             "SupportAnchorQuickview":true,
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[2,2],//后处理任务数
+                "MaxMIVICount":[4,4],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                     {

@@ -47,7 +47,7 @@ HAL_DATASPACE_V0_JFIF = 146931712,  // ((STANDARD_BT601_625 | TRANSFER_SMPTE_170
     // when mihal allocate a stream's GraBuffer, it will refresh a timer.
     // If no one else request the stream's GraBuffer for "BufferReclaimWaitMilliseconds",
     // then the idle buffers of that stream will be reclaimed to save memory
-    "BufferReclaimWaitMilliseconds": 3000,
+    "BufferReclaimWaitMilliseconds": 8000,
     // this is the time you wait for some buffers to get released when all the buffers of the
     // stream you are requesting are busy
     "RequestGraBufferTimeOutMilliseconds": 300,
@@ -161,7 +161,7 @@ HAL_DATASPACE_V0_JFIF = 146931712,  // ((STANDARD_BT601_625 | TRANSFER_SMPTE_170
             // but if we set exposure time to a large value, it will take very long time to
             // snapshot, so we need to disable mfnr when we set a long exposure time.
             // this variable is the max exposure time to allow mfnr. the unit is nano second.
-            "MfnrMaxExpTime": 250000000,
+            "MfnrMaxExpTime": 500000000,
             "SupportRawHD": true,
             "NumOfSnapshotRequiredByRemosaicHD": 3
         },
@@ -181,7 +181,7 @@ HAL_DATASPACE_V0_JFIF = 146931712,  // ((STANDARD_BT601_625 | TRANSFER_SMPTE_170
     },
     // you can't just keep sending tasks to mialgoengine, we need to confine the num
     // of task in process, (one task means one photographer)
-    "MialgoCapacity": 10,        // the total resource in mialgo
+    "MialgoCapacity": 16,        // the total resource in mialgo
     "MialgoTaskConsumption": {
         // the entries below show the reources cost by various photographer per snapshot.
         // If the sum of these resource reaches "MialgoCapacity", we will stop the app
@@ -342,7 +342,7 @@ HAL_DATASPACE_V0_JFIF = 146931712,  // ((STANDARD_BT601_625 | TRANSFER_SMPTE_170
         "snapshotLogPrintEnable": 0,
         "snapshotDumpEnable": 0,
         "moduleDiagEnable": 0,
-        "miviDumpEnable": 1
+        "miviDumpEnable": 0
     },
     "BugHunter":{
         "allinoneAlgoNoncriticalErrorCode": [0, 1023200]

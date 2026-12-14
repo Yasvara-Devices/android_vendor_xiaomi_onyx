@@ -2,16 +2,16 @@
 multiCameraLogicalXMLFile=onyx.xml
 
 # Camera Log
-enableTxtLogging=1
+enableTxtLogging=0
 offlineLogNumber=20
 offlineLoggerEnableBackupLog=FALSE
-logInfoMask=0x50000
+logInfoMask=0x0
 logVerboseMask=0x0
 logConfigMask=0x2
 CamxLogCoreCfg=0x80
-chiLogInfoMask=0x35BF
+chiLogInfoMask=0x0
 chiLogWarningMask=0x1
-logDumpMask=0xFFFFFFFFFFFEFFFF
+logDumpMask=0x0
 raiserecoverysigabrt=TRUE
 
 # DepthExtend
@@ -49,7 +49,7 @@ enableResortSensorData=FALSE
 EnableSeamlessStgCapture=8
 
 #after sale log
-enableCustomLogging=1
+enableCustomLogging=0
 customLogNumber=10
 
 #BinningMode
@@ -81,8 +81,8 @@ enable3rdCustomFpsRange=TRUE
 1 << 4    Unlimited recording time of 4K60
 1 << 5    Unlimited recording time of 4K120
 1 << 6    Disable 4K60 4mic
-videoDurationMask=0x7C
-enableCmdBufferOptimization=FALSE
+videoDurationMask=0x0
+enableCmdBufferOptimization=TRUE
 
 #which camera can enable seamless to stagger
 #00000001       - Wide
@@ -105,7 +105,7 @@ enableMFLOEMCustomization=TRUE
 enablePostZoomFOV=1
 maxDigitalZoom=10.0
 # 720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@24 0x80
-videoSATSupportedRange=0x3
+videoSATSupportedRange=0x8B
 satFallbackSwitch=0
 enableOverrideOFEOutputROI=0x1
 enableEarlyPipelineActivate=TRUE
@@ -181,7 +181,7 @@ bokehPreviewInputBufferAlignment=0
 bokehPreviewOutputBufferAlignment=0
 
 //MMFNR
-disableSR=TRUE
+disableSR=FALSE
 
 # enable SOT Tracker
 enableSOTTracker=FALSE
@@ -224,7 +224,7 @@ enableAutoHDRCapability=1
 VideoHDRPreferredMode=1
 
 #Video HDR Support Caps -- 1:REAR, 2:FRONT, 5:720P, 6:1080P, 8:4K
-VideoHdrConfigurations=1@8@24|1@5@30|1@6@30|1@8@30
+VideoHdrConfigurations=1@8@24|1@5@30|1@6@30|1@8@30|1@8@60
 
 # 0000 0001 rear default enable
 # 0000 0010 front default enable
@@ -250,7 +250,7 @@ NeedGLAndINTuningDataBuildRegion=global
 
 #early init wide module
 isEarlysettingsEnable=TRUE
-isActuatorEarlyInitEnable=FALSE
+isActuatorEarlyInitEnable=TRUE
 
 #Manual Video Log Mode
 #which Camera Supported
@@ -273,7 +273,7 @@ is60fpsDynamicSupported=TRUE
 dynamicFpsSupported=0@30|1@30|2@30|3@30|4@30|5@30|0@60|6@30|1@60|2@60|3@60|4@60|5@60|6@60
 
 # Front fps
-reduceFrontFPS=TRUE
+reduceFrontFPS=FALSE
 
 # portrait repair
 #Bit[0] - UI SAT support default not support
@@ -316,8 +316,8 @@ MiBackSpectralSensorName=None
 enableALSLightSensor=TRUE
 
 # Enable 3A DebugData
-enable3ADebugData=TRUE
-enable3ADebugDataCustomFilter=TRUE
+enable3ADebugData=FALSE
+enable3ADebugDataCustomFilter=FALSE
 
 #Enable APP gamma thresholds
 thresholds=4.0|0.975|0.01|0.975|0.01|0.676|0.08|0.855|0.01
@@ -439,7 +439,7 @@ drcThreshold=10000.0
 AIEnhancementVersion=2
 
 #videonight,720 = 5, 1080 = 6, 4K = 8, 8K = 3001
-VideoNightConfigurations=6@24|8@24
+VideoNightConfigurations=6@24|6@30|8@24|8@30
 enableDCG14bitOfflinePreview=TRUE
 
 #VideoBokeh Support
@@ -447,7 +447,7 @@ isVideoBokehSupported=TRUE
 isFrontVideoBokehSupported=TRUE
 
 #HLG:100  HDR10:010  HDR10+:001  HLG|HDR10:110  HLG|HDR10+:101
-VideoHdrAvailableConfigurations=001:1080P@30|001:1080P@60|001:4K@30
+VideoHdrAvailableConfigurations=001:1080P@30|001:1080P@60|001:4K@30|001:4K@60
 VideoHdrAvailableConfigurationsForFontCamera=001:1080P@30|001:1080P@60
 hdr10PVersion=qcom
 
@@ -519,13 +519,13 @@ enableMiCamSchedCaseMask=0x7
 MIGMESupport=1
 
 #for its
-supportISZFor3rd=FALSE
+supportISZFor3rd=TRUE
 
 #from EIS，oisPixelPerHallLSB_X  * 4096 / 1920
 oisPixelPerHallLSB=0.043478|0.043478
 
 #disable low light for 3part
-disable3PartLowLight=TRUE
+disable3PartLowLight=FALSE
 
 #xiaomi3AFeaturesMask
 xiaomi3AFeaturesMask=0x6
@@ -535,14 +535,14 @@ enableXiaomiCalibrationUpdate=TRUE
 cameraIdForCalibration=2|3
 
 # halBufferCacheMax
-halBufferCacheMax=8
+halBufferCacheMax=16
 disableCVPDriver=FALSE
 
 #temperature limit of thread priority 98
-highTemperatureBoostThreshold=48000
+highTemperatureBoostThreshold=52000
 
 # isJpegRSupported
-isJpegRSupported=FALSE
+isJpegRSupported=TRUE
 
 # SupportSencondSupplyOIS
 SupportSencondSupplyOIS=TRUE

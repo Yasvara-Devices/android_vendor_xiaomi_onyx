@@ -5,7 +5,7 @@
     "OpenLIFO" : 1,
     "WatermarkDown": true,
     "SrNodeHaveTwoOutPort" : false,
-    "NightBokehConcurrencyProcess" : false,
+    "NightBokehConcurrencyProcess" : true,
     "MialgoEnginePreviewThreadNum" : 6,
     "MialgoEngineCaptureThreadNum" : 12,
     "AppBugHunterWhiteList": [],
