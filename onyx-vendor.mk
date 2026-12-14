@@ -2581,7 +2581,6 @@ PRODUCT_PACKAGES += \
     libqcrilNrLogger \
     libqcrilNrPbmModule \
     libqcrilNrQtiBus \
-    libqcrilNrQtiMutex \
     libqcrilNrSmsModule \
     libqcrilNrSocketModule \
     libqcrilNrVoiceModule \

@@ -22102,6 +22102,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcrilNrQtiMutex",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
