@@ -48,6 +48,9 @@ on early-boot
     chown system system /sys/kernel/boot_adsp/ssr
     chmod 0777 /mnt/vendor/persist/sensors/acc_gyro_regdata.txt
 
+on post-fs-data
+    mkdir /data/vendor/sensors 0770 system system
+
 on post-fs-data && property:ro.build.type=userdebug
     #sensors log dir
     mkdir /data/vendor/sensors 0777 system system

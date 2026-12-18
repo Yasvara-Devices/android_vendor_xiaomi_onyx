@@ -1,0 +1,18 @@
+# Opt-in NXP SN220T StrongBox KeyMint 3.0 HAL (default OFF = zero overhead).
+# Controlled from Laras (Privacy -> Hardware StrongBox) via persist.sys.yasvara.strongbox.
+service vendor.keymint-strongbox /vendor/bin/hw/android.hardware.security.keymint-service.strongbox-nxp
+    class early_hal
+    user vendor_nxp_strongbox
+    group vendor_nxp_strongbox
+    capabilities WAKE_ALARM
+    disabled
+
+on init
+    setprop ro.strongbox.manufacturer "NXP"
+    setprop ro.strongbox.model "SN220"
+
+on property:persist.sys.yasvara.strongbox=1
+    start vendor.keymint-strongbox
+
+on property:persist.sys.yasvara.strongbox=0
+    stop vendor.keymint-strongbox

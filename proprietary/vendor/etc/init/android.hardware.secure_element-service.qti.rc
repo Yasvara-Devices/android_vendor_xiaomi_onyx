@@ -2,3 +2,12 @@ service vendor.secure_element /vendor/bin/hw/android.hardware.secure_element-ser
     class hal
     user system
     group nfc system
+
+on property:persist.sys.yasvara.nfc_awake=0 && property:persist.sys.yasvara.strongbox=0
+    stop vendor.secure_element
+
+on property:persist.sys.yasvara.nfc_awake=1
+    start vendor.secure_element
+
+on property:persist.sys.yasvara.strongbox=1
+    start vendor.secure_element

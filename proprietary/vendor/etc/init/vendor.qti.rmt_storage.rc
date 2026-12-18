@@ -7,5 +7,6 @@
 service vendor.rmt_storage /vendor/bin/rmt_storage
     class core
     user root
+    group system
     shutdown critical
     ioprio rt 0

@@ -4,4 +4,4 @@
 # Confidential and Proprietary - Qualcomm Technologies, Inc.
 #=============================================================================
 on post-fs-data
-    wait_for_prop vendor.all.modules.ready 1
+    wait_for_prop init.svc.vendor.modprobe stopped
