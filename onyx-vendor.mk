@@ -1049,12 +1049,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_3.txt \
     vendor/xiaomi/onyx/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_o10u_36_02_0b_video_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_o10u_36_02_0b_video_mode_dsc_dsi_panel.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_o10u_42_02_0a_video_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_o10u_42_02_0a_video_mode_dsc_dsi_panel.json \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_2x_y1280x720.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_2x_y1280x720.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_2x_y720x1280.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_2x_y720x1280.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_3x_y544x960.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_3x_y544x960.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_3x_y960x544.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_3x_y960x544.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_5x_y384x640.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_5x_y384x640.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/display/sm8735_sr_5x_y640x384.dlc:$(TARGET_COPY_OUT_ODM)/etc/display/sm8735_sr_5x_y640x384.dlc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init.panel_info.sh:$(TARGET_COPY_OUT_ODM)/etc/init.panel_info.sh \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
@@ -1482,11 +1476,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/init.vendor.ins.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.ins.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/init.vendor.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sensors.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qwesd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qwesd.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service_xiaomi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service_xiaomi.rc \
@@ -2038,12 +2029,9 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.offline \
     com.qti.chi.override \
-    gralloc.default \
     libEseUtils \
     libaudiocorehal.default \
     libaudiocorehal.qti \
-    libqtigatekeeper \
-    mapper.qti \
     mbedtls_qti \
     vendor.qti.hardware.bluetooth.finder-impl-qti \
     vendor.qti.hardware.bluetooth.xpanprovider-impl-qti \
@@ -2052,7 +2040,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth_sar@aidl-impl \
     vendor.qti.hardware.bttpi-impl \
     vendor.qti.hardware.fm-impl \
-    vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.soter-impl \
     vulkan.adreno \
     immunesystem.db.sqlite3 \
@@ -2071,7 +2058,6 @@ PRODUCT_PACKAGES += \
     libATFWD \
     libAlacSwDec \
     libApeSwDec \
-    libBlAlgointf \
     libCB \
     libDISAlgos \
     libDlhookDumpStates \
@@ -2174,7 +2160,6 @@ PRODUCT_PACKAGES += \
     libcamxcommonutils \
     libcamxcoreutils \
     libcamxcsl \
-    libcamxexternalformatutils \
     libcamxfdengine \
     libcamxhwlfrontend \
     libcamxhwlipedriver \
@@ -2217,7 +2202,6 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.debug \
     libcom.xiaomi.ecoenginemonitor \
     libcom.xiaomi.eventcallback \
-    libcom.xiaomi.grallocutils \
     libcom.xiaomi.ionutils \
     libcom.xiaomi.mawutils \
     libcom.xiaomi.mawutilsold \
@@ -2233,15 +2217,9 @@ PRODUCT_PACKAGES += \
     libcv_common \
     libdataitems \
     libdeflicker \
-    libdemura_oem_plugin \
-    libdfintf \
     libdiag \
     libdiagatbparser \
     libdiagjni \
-    libdigital-dimming \
-    libdisp-aba \
-    libdisplayqos \
-    libdisplayskuutils \
     libdolbyclstc \
     libdolbydecoderprocessor \
     libdolbyeglcore \
@@ -2273,9 +2251,6 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
-    libgralloc.qti \
-    libgralloccore \
-    libgrallocutils \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
@@ -2339,14 +2314,11 @@ PRODUCT_PACKAGES += \
     liblqe \
     liblvacfs_wrapper \
     libmapdata_api \
-    libmapperutils \
     libmcs \
     libmctfengine_stub \
     libmdsprpc \
-    libmemutils \
     libmfGhostDetection \
     libmfec \
-    libmialgo \
     libmialgo_ai_vision \
     libmialgo_aihighlight \
     libmialgoengine \
@@ -2356,7 +2328,6 @@ PRODUCT_PACKAGES += \
     libmicamera_aidl_device \
     libmicamera_aidl_provider \
     libmicamera_aidl_utils \
-    libmicamera_fps_checker \
     libmicamera_hal_core \
     libmicamera_hal_policy \
     libmidatabase \
@@ -2451,7 +2422,6 @@ PRODUCT_PACKAGES += \
     libqcodec2_imgtxrfilter \
     libqcodec2_mockfilter \
     libqcodec2_platform \
-    libqcodec2_srfilter \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
@@ -2466,9 +2436,6 @@ PRODUCT_PACKAGES += \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
-    libqdcm-algo \
-    libqdcm-json-mode-parser \
-    libqdcm-mode-parser \
     libqdi \
     libqdp \
     libqdpr \
@@ -2499,7 +2466,6 @@ PRODUCT_PACKAGES += \
     libqsh_ble_pb \
     libqshcamera \
     libqsocket \
-    libqspm-mem-utils-vendor \
     libqti-qesdk-secure \
     libqtigefar \
     libqtikeymaster4 \
@@ -2518,10 +2484,6 @@ PRODUCT_PACKAGES += \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdm-brightnessaware-parser \
-    libsdm-color \
-    libsdm-colormgr-algo \
-    libsdm-disp-vndapis \
     libsdsprpc \
     libseclog \
     libsensor_calibration \
@@ -2534,8 +2496,6 @@ PRODUCT_PACKAGES += \
     libsimulation \
     libsmemlog \
     libsn220u_fw \
-    libsnapdragoncolor-manager \
-    libsnapdragoncolor-qdcm \
     libsnpe_config \
     libsns_device_mode_stub \
     libsns_direct_channel_stub \
@@ -2768,7 +2728,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.camera.synthetic-impl \
     vendor.xiaomi.hardware.display.mihwcextension-V1-ndk \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
-    vendor.xiaomi.hardware.misys.common-V3-ndk \
     vendor_lib_rfsa_adsp_activity_napp_header \
     vendor_lib_rfsa_adsp_activity_so \
     vendor_lib_rfsa_adsp_chre_qsh_shim_so \
@@ -2895,7 +2854,6 @@ PRODUCT_PACKAGES += \
     com.xiaomi.zsl.single \
     com.xiaomi.zsl.sr \
     displayfeature.default \
-    fingerprint.goodix_fod.default \
     fingerprint.jiiov.default \
     libAncHumanPreviewBokeh \
     libIntelligentFocus \
@@ -2925,10 +2883,7 @@ PRODUCT_PACKAGES += \
     libawcal \
     libcamera_scene \
     libcameraheif \
-    libcolortempmode \
     libcrussp \
-    libdisplaycount \
-    libdisplaylog \
     libdither \
     libdynamicelvss \
     libeyecare \
@@ -3025,7 +2980,6 @@ PRODUCT_PACKAGES += \
     c2_manifest_vendor.xml \
     dataconnection-saidl.xml \
     manifest_btaudiocoreservices_qti.xml \
-    mapper.qti.xml \
     mwqem-saidl.xml \
     qasr_vintf.xml \
     qms-saidl.xml \
@@ -3053,34 +3007,19 @@ PRODUCT_PACKAGES += \
     android.hardware.security.keymint-service.strongbox.xml \
     android.hardware.security.sharedsecret-service.strongbox.xml \
     SoterProvisioningTool \
-    dspservice \
-    feature_enabler_client \
     hdcp1prov \
     hdcp2p2prov \
     android.hardware.bluetooth@aidl-service-qti \
-    android.hardware.gatekeeper-service-qti \
     android.hardware.secure_element-service.qti \
-    android.hardware.security.keymint-service-qti \
-    vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.minkipcbinder@1.0-service \
-    vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.soter-service \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
-    loc_launcher \
-    pm-proxy \
-    pm-service \
-    qmipriod \
-    qseecomd \
     qwes_cli \
     qwesd \
-    shsusrd \
-    ssgtzd \
     system_dlkm_modprobe \
     vendor.qti.hardware.soter-provision \
     vendor_modprobe \
-    android.hardware.gnss-aidl-service-qti \
-    dvs-aidl-service
+    android.hardware.gnss-aidl-service-qti
 
 PRODUCT_PACKAGES += \
     vendor_lib64_camera_aon_front_i_1_pb \

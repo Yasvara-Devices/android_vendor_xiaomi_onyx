@@ -3,7 +3,7 @@ multiCameraLogicalXMLFile=onyx.xml
 
 # Camera Log
 enableTxtLogging=0
-offlineLogNumber=20
+offlineLogNumber=0
 offlineLoggerEnableBackupLog=FALSE
 logInfoMask=0x0
 logVerboseMask=0x0
@@ -50,7 +50,7 @@ EnableSeamlessStgCapture=8
 
 #after sale log
 enableCustomLogging=0
-customLogNumber=10
+customLogNumber=0
 
 #BinningMode
 enableSensorBitSwitch=FALSE
