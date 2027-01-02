@@ -8106,7 +8106,6 @@ cc_prebuilt_library_shared {
                 "libgralloctypes",
                 "vendor.qti.hardware.display.mapper@4.0",
                 "android.hardware.graphics.mapper@4.0",
-                "vendor.qti.hardware.display.mapperextensions@1.0",
                 "vendor.qti.hardware.display.mapperextensions@1.1",
                 "libhidlbase",
                 "vendor.qti.hardware.display.mapper@3.0",
@@ -9847,6 +9846,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libbinder_ndk",
                 "vendor.qti.qspmhal-V1-ndk",
+                "vendor.qti.snapdragonServices-V2-ndk",
                 "libqspm-mem-utils-vendor",
                 "libdl",
                 "libz",
@@ -9917,6 +9917,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadsp_default_listener",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -9943,6 +9944,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadsprpc",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -13978,6 +13980,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libgpt",
+    installable: false,
     owner: "xiaomi",
     strip: {
         none: true,
@@ -14163,6 +14166,9 @@ cc_prebuilt_library_shared {
                 "libz",
                 "libsync",
                 "libdmabufheap",
+                "libbinder_ndk",
+                "libnativewindow",
+                "vendor.qti.hardware.hexlp-V2-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -15348,6 +15354,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "liblog",
+                "libgsl",
                 "libc++",
                 "libc",
                 "libm",
@@ -20145,6 +20152,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqsh",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -22867,6 +22875,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "sensors.qsh",
     owner: "xiaomi",
+    installable: false,
     strip: {
         none: true,
     },
@@ -23924,6 +23933,58 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.snapdragonServices-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.snapdragonServices-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.hexlp-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.hexlp-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libnativewindow",
+                "android.hardware.common-V2-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -30997,6 +31058,7 @@ prebuilt_etc_xml {
 prebuilt_etc_xml {
     name: "android.hardware.gnss-aidl-service-qti.xml",
     owner: "xiaomi",
+    installable: false,
     src: "proprietary/odm/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
@@ -31373,6 +31435,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.media.c2@1.0-service",
     owner: "xiaomi",
+    installable: false,
     target: {
         android_arm64: {
             srcs: [
@@ -31414,6 +31477,7 @@ cc_prebuilt_binary {
 sh_binary {
     name: "system_dlkm_modprobe",
     owner: "xiaomi",
+    installable: false,
     src: "proprietary/vendor/bin/system_dlkm_modprobe.sh",
     filename: "system_dlkm_modprobe.sh",
     soc_specific: true,
@@ -31452,6 +31516,7 @@ cc_prebuilt_binary {
 sh_binary {
     name: "vendor_modprobe",
     owner: "xiaomi",
+    installable: false,
     src: "proprietary/vendor/bin/vendor_modprobe.sh",
     filename: "vendor_modprobe.sh",
     soc_specific: true,
@@ -31460,6 +31525,7 @@ sh_binary {
 cc_prebuilt_binary {
     name: "android.hardware.gnss-aidl-service-qti",
     owner: "xiaomi",
+    installable: false,
     target: {
         android_arm64: {
             srcs: [
